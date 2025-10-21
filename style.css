@@ -1,0 +1,114 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f8fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #ffb347, #ffcc33);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.menu-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.menu-info {
+  padding: 1rem;
+  text-align: center;
+}
+
+.menu-info h3 {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.menu-info p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.price {
+  font-weight: 600;
+  color: #e67e22;
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.order-btn {
+  display: inline-block;
+  background: #25d366;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 1rem;
+  transition: background 0.2s ease;
+}
+
+.order-btn:hover {
+  background: #1eb954;
+}
+
+.maps {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: #fff5cc;
+}
+
+.maps h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+iframe {
+  border: none;
+  border-radius: 15px;
+  width: 90%;
+  height: 300px;
+  max-width: 800px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #ffcc33;
+  color: #333;
+  font-size: 0.9rem;
+}
